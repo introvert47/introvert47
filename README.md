@@ -6,7 +6,7 @@
 
 ### Hi, I'm Hamza
 
-I'm an AI-native developer from Faisalabad, Pakistan. I'm self-taught and I use AI in every step of building, from the first prototype to the release. My apps are live, and you can install them.
+I'm 16, an AI-native developer from Faisalabad, self-taught, and I ship apps people can install.
 
 <p>
 <a href="https://dev-portfolio-02.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-dev--portfolio--02.vercel.app-CBA6F7?style=for-the-badge&logo=vercel&logoColor=1e1e2e" /></a>
