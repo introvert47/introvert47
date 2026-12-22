@@ -25,7 +25,6 @@ I'm 16, an AI-native developer from Faisalabad, self-taught, and I ship apps peo
 - **[T.A.R.S.](https://tarz01.vercel.app/)**: an offline-capable voice assistant that also runs as an Android app.
 - **[Gesture Particles](https://gesture002.vercel.app/)**: webcam hand tracking that moves particles in real time.
 - **[Jinnah Science Academy](https://jinnah-science-academy.vercel.app/)**: a website built for a tutoring academy.
-- **Optimus**: a private voice assistant with memory across sessions.
 
 Learning: LLM fine-tuning.
 
